@@ -1,0 +1,50 @@
+INFO:customer_api:Deals router imported successfully
+INFO:customer_api:Deals API router mounted successfully
+INFO:     Started server process [89016]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8003 (Press CTRL+C to quit)
+INFO:     127.0.0.1:59626 - "OPTIONS /api/customer/meal-suggestions/generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59626 - "POST /api/customer/meal-suggestions/generate HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:59692 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59724 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59724 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59780 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59780 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59847 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60180 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60180 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60222 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60222 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60222 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60222 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60222 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60222 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60222 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60222 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60222 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60222 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60222 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60222 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60222 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60222 - "GET /api/customer/deals/all?store=Plaza+Vea&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60366 - "GET /api/customer/deals/all?store=Wong&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60366 - "GET /api/customer/deals/all?store=PedidosYa&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60366 - "GET /api/customer/deals/all?store=Rappi&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60366 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60366 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60709 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60734 - "POST /api/customer/meal-suggestions/generate HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61068 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61072 - "POST /api/customer/meal-suggestions/generate HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:61074 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62785 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62789 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62798 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62808 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63176 - "OPTIONS /api/customer/meal-suggestions/generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63176 - "POST /api/customer/meal-suggestions/generate HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:63176 - "POST /api/customer/meal-suggestions/generate HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:63176 - "GET /api/customer/deals/all?store=Metro&limit=18 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63657 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63688 - "POST /api/customer/nutrition/calculate-macros HTTP/1.1" 404 Not Found

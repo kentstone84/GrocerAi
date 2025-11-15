@@ -1,0 +1,63 @@
+/Users/kentstone/Desktop/grocerai/Backend/customer_api.py:97: PydanticDeprecatedSince20: Pydantic V1 style `@validator` validators are deprecated. You should migrate to Pydantic V2 style `@field_validator` validators, see the migration guide for more details. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  @validator('password')
+/Users/kentstone/Desktop/grocerai/Backend/customer_api.py:156: PydanticDeprecatedSince20: Pydantic V1 style `@validator` validators are deprecated. You should migrate to Pydantic V2 style `@field_validator` validators, see the migration guide for more details. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  @validator('rating')
+INFO:     Will watch for changes in these directories: ['/Users/kentstone/Desktop/grocerai/Backend']
+INFO:     Uvicorn running on http://0.0.0.0:8003 (Press CTRL+C to quit)
+INFO:     Started reloader process [36840] using StatReload
+INFO:     Started server process [38003]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:57839 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57872 - "GET /api/customer/health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57874 - "POST /api/customer/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57878 - "GET /api/customer/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57884 - "POST /api/customer/family-members HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57891 - "POST /api/customer/pantry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57897 - "GET /api/customer/pantry HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57903 - "POST /api/customer/meal-suggestions/generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57927 - "GET /api/customer/meal-suggestions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57933 - "POST /api/customer/shopping-lists HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57939 - "GET /api/customer/shopping-lists HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57979 - "GET /api/customer/health HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57981 - "POST /api/customer/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57985 - "GET /api/customer/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57991 - "POST /api/customer/family-members HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57997 - "POST /api/customer/pantry HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58003 - "GET /api/customer/pantry HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58009 - "POST /api/customer/meal-suggestions/generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58037 - "GET /api/customer/meal-suggestions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58043 - "POST /api/customer/shopping-lists HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58049 - "GET /api/customer/shopping-lists HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56972 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58333 - "GET /health HTTP/1.1" 200 OK
+WARNING:  StatReload detected changes in 'orchestrator.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [38003]
+INFO:     Started server process [45496]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  StatReload detected changes in 'orchestrator.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45496]
+INFO:     Started server process [45803]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:58596 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58720 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58744 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58771 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59579 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59583 - "GET /health%3B HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:59617 - "GET /health HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [45803]
+INFO:     Stopping reloader process [36840]
